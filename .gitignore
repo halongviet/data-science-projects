@@ -1,0 +1,13 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# datasets and trained models are intentionally not tracked
+*.pth
+*.joblib
+*.wav
+*.zip
+data/
